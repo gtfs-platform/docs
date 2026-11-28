@@ -1,6 +1,6 @@
 # docs
 
-The domain and the product of [gtfs-platform](https://gitlab.com/groups/m4teusz-korzeniowski/gtfs-platform): what is built and why.
+The domain and the product of [gtfs-platform](https://github.com/gtfs-platform): what is built and why.
 How it is built lives in each code repository.
 
 It will hold:
@@ -9,4 +9,4 @@ It will hold:
 - `features/` — one file per feature, with acceptance criteria written as Spock feature method names, e.g. `should return the next departures from a stop`.
 - `decisions/` — decisions that span repositories, one file each.
 
-Status: placeholder, not started. The content still lives in the [backend](https://gitlab.com/m4teusz-korzeniowski/gtfs-platform/backend) docs and moves here later.
+Status: placeholder, not started. The content still lives in the [backend](https://github.com/gtfs-platform/backend) docs and moves here later.
