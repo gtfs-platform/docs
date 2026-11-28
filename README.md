@@ -9,4 +9,4 @@ It will hold:
 - `features/` — one file per feature, with acceptance criteria written as Spock feature method names, e.g. `should return the next departures from a stop`.
 - `decisions/` — decisions that span repositories, one file each.
 
-Status: placeholder, not started. The content still lives in the [mpk-lodz-api](https://gitlab.com/m4teusz-korzeniowski/gtfs-platform/mpk-lodz-api) docs and moves here later.
+Status: placeholder, not started. The content still lives in the [backend](https://gitlab.com/m4teusz-korzeniowski/gtfs-platform/backend) docs and moves here later.
