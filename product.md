@@ -21,10 +21,11 @@ Each item becomes a Feature issue in this repository, saying what the user can d
 
 ### Release 1: Łódź timetables
 
-- **Stop search** — find a stop by name, or see the stops nearby.
-- **Live departures from a stop** — the next departures from now, each showing whether it is on time, late, early or cancelled.
-- **Timetable for a date** — the full timetable of a stop for a chosen day.
-- **Line route** — the stops of a line in both directions, each leading to its timetable.
+- **App shell** ([#4](https://github.com/gtfs-platform/docs/issues/4)) — open the app straight onto the stop map, move between its parts, switch the language.
+- **Stop map** ([#5](https://github.com/gtfs-platform/docs/issues/5)) — the stops around the user on a map; move around to find others, or jump to a stop by name.
+- **Stop details** ([#6](https://github.com/gtfs-platform/docs/issues/6)) — the lines that serve a stop, its next departures with whether each is on time, and the stops nearby.
+- **Timetable for a day** ([#7](https://github.com/gtfs-platform/docs/issues/7)) — every departure from a stop on a chosen day.
+- **Line route** ([#8](https://github.com/gtfs-platform/docs/issues/8)) — the stops of a line in both directions, each leading to its departures.
 
 ### Release 2: another city
 
@@ -43,7 +44,7 @@ Each item becomes a Feature issue in this repository, saying what the user can d
 
 ### Later
 
-- **Map** — a journey and its stops on a map; possibly live vehicle positions.
+- **More on the map** — a planned journey drawn on the map; possibly live vehicle positions.
 - **Bikes and scooters** — if the city publishes the data.
 
 ## Product Decisions
