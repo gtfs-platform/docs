@@ -24,7 +24,7 @@ The platform is developed on one Windows 11 machine (31 GB of memory, 16 threads
 ## Measured on 2026-12-05
 
 - The emulator (`medium_phone`, API 36, 2 GB of guest memory) boots headless in about 38 seconds and holds 3.4 GB right after the start. Rendering is software (SwiftShader): WSL gives the emulator no GPU. It is enough for running the app, screenshots and reading the layout.
-- With the backend, its database and the emulator running, 11 of the 16 GB were in use before any build started.
+- With the backend and its database running, the emulator started, and the mobile Gradle daemon (3.3 GB) and Kotlin daemon (1.8 GB) left idle after a build, 11 of the 16 GB were in use.
 - `./gradlew check` in `mobile` (lint, ktlint, tests, screenshots) passes inside the limits; on GitHub's runner it takes about three minutes.
 - Android Gradle Plugin 9.5, Robolectric and Roborazzi run on JDK 25; JDK 21 was not needed.
 - Android CLI honours `--no-metrics` from `~/.androidrc`: with the flag nothing is written to its metrics spool, without it every command records one event.
